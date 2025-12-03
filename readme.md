@@ -24,7 +24,6 @@ npm start
 ### Uso
 
 ```sh
-npm install
 npm start
 ```
 
